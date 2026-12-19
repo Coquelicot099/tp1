@@ -1,3 +1,4 @@
 Bonjour Git
 Je teste Git
 Test des branches
+Test du rebase
